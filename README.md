@@ -33,3 +33,38 @@ Summary:
 Ideal card image: 16:9 ratio (400×225)
 Key properties: aspect-ratio, object-fit: cover, width: 100%, overflow: hidden
 Never hardcode both width & height
+
+\*\*\* aspect ratio for container not for images;
+
+\*\*\* FlexBox:
+
+Conatiner:
+display: flex;
+flex-direction: row | column;
+justify-content: flex-start | center | space-between;
+align-items: stretch | center | flex-start;
+gap: 12px;
+flex-wrap: wrap;
+
+item:
+flex-grow
+flex-shrink
+flex-basis
+flex
+align-self
+
+\*\*\* Grid:
+
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: auto;
+gap: 16px;
+
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+\*\*\*Clamping the lines
+
+display: -webkit-box;
+-webkit-line-clamp: 3; // : unset; to rset the clamping;
+-webkit-box-orient: vertical;
+overflow: hidden;
